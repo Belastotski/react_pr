@@ -51,4 +51,3 @@ jobs:
           PY
       - name: Report test coverage
         run: echo 'No automated test/build command is configured on this branch. Repository checks only.' >> "$GITHUB_STEP_SUMMARY"
-
